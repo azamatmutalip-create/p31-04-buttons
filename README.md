@@ -6,11 +6,11 @@
 
 | | ФИО | GitHub |
 |---|---|---|
-| Номер команды | | |
-| Студент 1 | | |
-| Студент 2 | | |
+| Номер команды |2 | |
+| Студент 1 | |azamatmutalip-create |
+| Студент 2 | |kusainivroha2009-coder |
 
-Тема нашего приложения (из задания 3): `впишите сюда`
+Тема нашего приложения (из задания 3): `Фитнес Трекер`
 
 Ссылка на файл Figma команды (тот же файл):
 
@@ -206,14 +206,14 @@
 
 | № | Вариант | Текст | Фон | Контраст |
 |---|---|---|---|---|
-| 1 | `Primary` · `Default` | `Neutral/0` | `Primary/500` | |
-| 2 | `Primary` · `Hover` | `Neutral/0` | `Primary/700` | |
-| 3 | `Primary` · `Pressed` | `Neutral/0` | `Primary/900` | |
-| 4 | `Secondary` · `Default` | `Primary/500` | `Neutral/0` | |
-| 5 | `Secondary` · `Hover` | `Primary/700` | `Primary/100` | |
-| 6 | `Secondary` · `Pressed` | `Primary/900` | `Primary/100` | |
-| 7 | `Text` · `Hover` | `Primary/700` | `Neutral/50` | |
-| 8 | `Text` · `Pressed` | `Primary/700` | `Neutral/100` | |
+| 1 | `Primary` · `Default` | `Neutral/0` | `Primary/500` | 5.11 |
+| 2 | `Primary` · `Hover` | `Neutral/0` | `Primary/700` | 12.47 |
+| 3 | `Primary` · `Pressed` | `Neutral/0` | `Primary/900` | 16.74 |
+| 4 | `Secondary` · `Default` | `Primary/500` | `Neutral/0` | 5.11 |
+| 5 | `Secondary` · `Hover` | `Primary/700` | `Primary/100` | 10.38 |
+| 6 | `Secondary` · `Pressed` | `Primary/900` | `Primary/100` | 13.94 |
+| 7 | `Text` · `Hover` | `Primary/700` | `Neutral/50` | 11.65 |
+| 8 | `Text` · `Pressed` | `Primary/700` | `Neutral/100` | 10.64 |
 
 ## Как сдать работу через GitHub
 
