@@ -15,7 +15,7 @@
 Ссылка на файл Figma команды (тот же файл):
 
 ```
-вставьте ссылку сюда
+https://www.figma.com/design/MesjluVtg942yAOkNj1DcS/02-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0?node-id=67-276&t=FKklnESPxP5K4Df0-1
 ```
 
 ## Сегодня: компоненты
